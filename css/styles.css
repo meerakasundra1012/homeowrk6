@@ -1,0 +1,64 @@
+/* Color Palette
+#0d1b2a - color 1 (header background)
+#1b263b - color 2 (footer background)
+#415a77 - color 3 (work experience background)
+#e0e1dd - color 4 (education background)
+*/
+
+/* Global styles 
+------------------------------------*/
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+h1 {
+    font-family: 'Lora', serif;
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: 'Lora', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+
+/* Header & Footer 
+------------------------------------*/
+header {
+    background: #0d1b2a;
+    color: #e0e1dd;
+    padding: 1.5rem;
+}
+
+header img {
+    max-width: 180px;
+    max-height: 180px;
+    display: block;
+}
+
+footer {
+    background: #1b263b;
+    color: #e0e1dd;
+    padding: 1.5rem;
+}
+
+
+/* Work Experience
+------------------------------------*/
+.work-experience {
+    background: #415a77;
+    color: #e0e1dd;
+    padding: 1.5rem;
+}
+
+
+/* Education
+------------------------------------*/
+.education {
+    background: #e0e1dd;
+    color: #0d1b2a;
+    padding: 1.5rem;
+}
